@@ -1,6 +1,6 @@
 {
   "login": "momagdy13",
-  "pullRequests": 39,
+  "pullRequests": 43,
   "reviews": 0,
   "issues": 0,
   "busiestDay": {
@@ -9,10 +9,10 @@
   },
   "avgPerActiveDay": 8.6,
   "activeRate": 44,
-  "spanDays": 1197,
+  "spanDays": 1198,
   "weekday": [
     825,
-    816,
+    826,
     741,
     902,
     860,
@@ -21,23 +21,19 @@
   ],
   "topWeekday": "Wednesday",
   "topWeekdayShare": 20,
-  "updated": "2026-11-30T08:40:51.326Z",
+  "updated": "2026-12-01T02:33:07.736Z",
   "since": 2023,
-  "commits": 4438,
-  "contributions": 4510,
-  "activeDays": 523,
+  "commits": 4444,
+  "contributions": 4520,
+  "activeDays": 524,
   "longestStreak": 27,
   "longestStreakFrom": "2026-08-08",
   "longestStreakTo": "2026-09-03",
-  "currentStreak": 1,
+  "currentStreak": 2,
   "currentStreakFrom": "2026-11-29",
-  "currentStreakTo": "2026-11-29",
+  "currentStreakTo": "2026-11-30",
   "firstContribution": "2023-08-22",
   "last31": [
-    {
-      "date": "2026-10-31",
-      "count": 1
-    },
     {
       "date": "2026-11-01",
       "count": 9
@@ -156,6 +152,10 @@
     },
     {
       "date": "2026-11-30",
+      "count": 10
+    },
+    {
+      "date": "2026-12-01",
       "count": 0
     }
   ],
@@ -177,16 +177,11 @@
     },
     {
       "year": 2026,
-      "commits": 2484,
-      "contributions": 2528
+      "commits": 2490,
+      "contributions": 2538
     }
   ],
   "months": [
-    {
-      "key": "2025-12",
-      "label": "Dec",
-      "total": 311
-    },
     {
       "key": "2026-01",
       "label": "Jan",
@@ -240,7 +235,12 @@
     {
       "key": "2026-11",
       "label": "Nov",
-      "total": 391
+      "total": 401
+    },
+    {
+      "key": "2026-12",
+      "label": "Dec",
+      "total": 0
     }
   ]
 }
