@@ -92,9 +92,9 @@ I like owning a feature end to end: the screens, the state behind them, the API 
 
 <!-- STATS:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=202612151408" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=202612151408" />
-  <img src="assets/activity-light.svg?v=202612151408" alt="4,897 contributions, 4,804 commits, 60 pull requests, 0 code reviews, 0 issues, 539 active days, current streak 17 days, longest streak 27 days, 4 production apps on Android, iOS, Web" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=202612291235" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=202612291235" />
+  <img src="assets/activity-light.svg?v=202612291235" alt="5,147 contributions, 5,038 commits, 76 pull requests, 0 code reviews, 0 issues, 550 active days, current streak 3 days, longest streak 27 days, 4 production apps on Android, iOS, Web" width="100%" />
 </picture>
 <!-- STATS:END -->
 

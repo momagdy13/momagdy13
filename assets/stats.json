@@ -1,102 +1,46 @@
 {
   "login": "momagdy13",
-  "pullRequests": 60,
+  "pullRequests": 76,
   "reviews": 0,
   "issues": 0,
   "busiestDay": {
     "date": "2026-12-06",
     "count": 99
   },
-  "avgPerActiveDay": 9.1,
-  "activeRate": 44,
-  "spanDays": 1212,
+  "avgPerActiveDay": 9.4,
+  "activeRate": 45,
+  "spanDays": 1226,
   "weekday": [
-    956,
-    873,
-    805,
-    942,
-    897,
-    273,
+    997,
+    916,
+    835,
+    1020,
+    947,
+    281,
     151
   ],
-  "topWeekday": "Sunday",
+  "topWeekday": "Wednesday",
   "topWeekdayShare": 20,
-  "updated": "2026-12-15T14:08:59.071Z",
+  "updated": "2026-12-29T12:35:16.871Z",
   "since": 2023,
-  "commits": 4804,
-  "contributions": 4897,
-  "activeDays": 539,
+  "commits": 5038,
+  "contributions": 5147,
+  "activeDays": 550,
   "longestStreak": 27,
   "longestStreakFrom": "2026-08-08",
   "longestStreakTo": "2026-09-03",
-  "currentStreak": 17,
-  "currentStreakFrom": "2026-11-29",
-  "currentStreakTo": "2026-12-15",
+  "currentStreak": 3,
+  "currentStreakFrom": "2026-12-27",
+  "currentStreakTo": "2026-12-29",
   "firstContribution": "2023-08-22",
   "last31": [
-    {
-      "date": "2026-11-15",
-      "count": 36
-    },
-    {
-      "date": "2026-11-16",
-      "count": 21
-    },
-    {
-      "date": "2026-11-17",
-      "count": 18
-    },
-    {
-      "date": "2026-11-18",
-      "count": 8
-    },
-    {
-      "date": "2026-11-19",
-      "count": 7
-    },
-    {
-      "date": "2026-11-20",
-      "count": 93
-    },
-    {
-      "date": "2026-11-21",
-      "count": 10
-    },
-    {
-      "date": "2026-11-22",
-      "count": 33
-    },
-    {
-      "date": "2026-11-23",
-      "count": 34
-    },
-    {
-      "date": "2026-11-24",
-      "count": 5
-    },
-    {
-      "date": "2026-11-25",
-      "count": 13
-    },
-    {
-      "date": "2026-11-26",
-      "count": 25
-    },
-    {
-      "date": "2026-11-27",
-      "count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "count": 0
-    },
     {
       "date": "2026-11-29",
       "count": 31
     },
     {
       "date": "2026-11-30",
-      "count": 15
+      "count": 16
     },
     {
       "date": "2026-12-01",
@@ -156,7 +100,63 @@
     },
     {
       "date": "2026-12-15",
-      "count": 14
+      "count": 27
+    },
+    {
+      "date": "2026-12-16",
+      "count": 8
+    },
+    {
+      "date": "2026-12-17",
+      "count": 31
+    },
+    {
+      "date": "2026-12-18",
+      "count": 8
+    },
+    {
+      "date": "2026-12-19",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 26
+    },
+    {
+      "date": "2026-12-21",
+      "count": 7
+    },
+    {
+      "date": "2026-12-22",
+      "count": 7
+    },
+    {
+      "date": "2026-12-23",
+      "count": 70
+    },
+    {
+      "date": "2026-12-24",
+      "count": 19
+    },
+    {
+      "date": "2026-12-25",
+      "count": 0
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
+      "count": 15
+    },
+    {
+      "date": "2026-12-28",
+      "count": 35
+    },
+    {
+      "date": "2026-12-29",
+      "count": 10
     }
   ],
   "years": [
@@ -177,8 +177,8 @@
     },
     {
       "year": 2026,
-      "commits": 2850,
-      "contributions": 2915
+      "commits": 3084,
+      "contributions": 3165
     }
   ],
   "months": [
@@ -235,12 +235,12 @@
     {
       "key": "2026-11",
       "label": "Nov",
-      "total": 406
+      "total": 407
     },
     {
       "key": "2026-12",
       "label": "Dec",
-      "total": 372
+      "total": 621
     }
   ]
 }
