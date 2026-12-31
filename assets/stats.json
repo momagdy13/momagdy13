@@ -9,7 +9,7 @@
   },
   "avgPerActiveDay": 9.4,
   "activeRate": 45,
-  "spanDays": 1227,
+  "spanDays": 1228,
   "weekday": [
     997,
     916,
@@ -21,7 +21,7 @@
   ],
   "topWeekday": "Wednesday",
   "topWeekdayShare": 20,
-  "updated": "2026-12-30T23:47:54.862Z",
+  "updated": "2026-12-31T06:48:27.950Z",
   "since": 2023,
   "commits": 5055,
   "contributions": 5165,
@@ -34,10 +34,6 @@
   "currentStreakTo": "2026-12-30",
   "firstContribution": "2023-08-22",
   "last31": [
-    {
-      "date": "2026-11-30",
-      "count": 16
-    },
     {
       "date": "2026-12-01",
       "count": 8
@@ -157,6 +153,10 @@
     {
       "date": "2026-12-30",
       "count": 10
+    },
+    {
+      "date": "2026-12-31",
+      "count": 0
     }
   ],
   "years": [
